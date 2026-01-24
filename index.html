@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WiFi Access</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: #111827;
+      padding: 20px;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 360px;
+    }
+    h2 { text-align: center; }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+    }
+    button.secondary {
+      background: #16a34a;
+    }
+    select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+    #oper-hint {
+      margin-top: 10px;
+      color: #facc15;
+      text-align: center;
+    }
+    #input-voucher { display: none; }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Select Internet Package</h2>
+
+  <select id="plan">
+    <option value="">-- Choose Plan --</option>
+    <option value="daily">Daily – 24 Hours</option>
+    <option value="weekly">Weekly – 7 Days</option>
+    <option value="monthly">Monthly – 30 Days</option>
+  </select>
+
+  <button onclick="pay()">Pay with AzamPay</button>
+
+  <div id="input-voucher">
+    <input type="hidden" id="voucherCode" />
+    <button class="secondary" id="button-login">Connect</button>
+  </div>
+
+  <div id="oper-hint"></div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
